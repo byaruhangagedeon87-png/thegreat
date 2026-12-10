@@ -1,0 +1,117 @@
+/* Portfolio V3 — brighter charcoal, ember orange and warm editorial surfaces */
+:root{
+  --ink:#10100f;--ink2:#191714;--panel:#211e1a;--paper:#f5f0e8;--white:#fffaf4;
+  --muted:#aaa39a;--gold:#f07832;--cyan:#f39a5d;--blue:#c95b20;--line:rgba(255,235,215,.16);
+  --sans:"DM Sans",sans-serif;--display:Manrope,sans-serif;--serif:"Playfair Display",Georgia,serif;
+  --ember:#ed6b25;--copper:#a94316;--cream:#f5f0e8;--ink-light:#27221d;
+}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:#11100f;color:#fffaf4}
+::selection{background:#f07832;color:#17110d}
+a:focus-visible,button:focus-visible{outline:2px solid #ff9b5e;outline-offset:4px}
+.skip-link{background:#f07832;color:#17110d}
+.header{border-color:rgba(255,225,205,.18)}
+.wordmark span,.nav a:hover,.underlink:hover{color:#f07832}
+.nav{color:#e1d8ce}
+.nav-cta{border-color:#b95320;background:rgba(240,120,50,.08)}
+.nav-cta span{color:#ff9457}
+.hero{min-height:700px;background:radial-gradient(ellipse at 78% 43%,rgba(185,69,20,.36),transparent 36%),radial-gradient(ellipse at 15% 5%,rgba(110,45,18,.25),transparent 34%)}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(110deg,transparent 45%,rgba(245,123,53,.055),transparent 75%);animation:ember-drift 12s ease-in-out infinite alternate}
+.eyebrow,.eyebrow>span{color:#ff9457}.eyebrow>span{background:#f07832}
+.hero h1 em,.about h2 em,.work h2 em,.research h2 em,.recognition h2 em,.media h2 em,.contact h2 em{color:#ff985d}
+.hero-lead{color:#f0e8df}.hero-sub{color:#c0b4a8}
+.button-gold{background:#f07832;color:#1b120c;box-shadow:0 8px 28px rgba(208,83,26,.18)}
+.button-gold:hover{background:#ff985d;transform:translateY(-2px)}
+.live-dot{background:#f07832;box-shadow:0 0 12px #f07832}
+.portrait-frame{border-color:#e36b2d;background:#211710}
+.portrait-placeholder{background:radial-gradient(ellipse at 50% 32%,#87502e 0,#3b281e 39%,#171311 80%)}
+.portrait-placeholder:before,.portrait-placeholder:after{border-color:#f078324d}
+.portrait-initials{color:#f5d9c4}
+.portrait-stamp{background:#f07832;color:#1a100b}
+.portrait-label{color:#c8b9aa}
+.hero-ghost{color:#ff8a4510}
+.ticker{background:#f3e9dc;border-color:#e1d1c0;color:#2a211b}
+.ticker>div{color:#302720}.ticker i{color:#d75d20}
+.about,.research,.media{background:#f5f0e8;color:#201b17}
+.about{background:#f3ece2}
+.section-index{color:#b44d1d}.section-index span{color:#c9b9a9}
+.dark-eyebrow{color:#b65323}
+.about h2,.research h2,.media h2{color:#201b17}
+.about h2 em,.research h2 em,.media h2 em{color:#b84e1b}
+.about-statement{color:#28211b}
+.body-copy p,.research-intro,.media-intro{color:#655b52}
+.text-link{color:#2b211a;border-color:#e2763b}.text-link span{color:#c85a24}
+.work{background:linear-gradient(145deg,#211812,#171411 65%,#24170f)}
+.work .eyebrow{color:#ff9a60}.work h2 em{color:#ff9657}
+.work-intro p{color:#d1c4b8}
+.button-outline{border-color:#b85a2a;color:#fff2e8}.button-outline span{color:#ff9a60}
+.project-card{background:#2a211b;border-color:#503322;box-shadow:0 12px 32px #09060445}
+.project-card:hover{border-color:#f07832;box-shadow:0 18px 42px #09060470}
+.card-meta{color:#d1b9a7}.state-award,.state-progress,.state-concept{color:#ff9a60}
+.cosmic-art{background:radial-gradient(ellipse at 50% 50%,#754222,#211610 72%)}
+.orbit{border-color:#ff9a6065}.o2{border-color:#f5c7a055}
+.market-art{background:linear-gradient(130deg,#8a451e,#2b1b13)}
+.market-window{box-shadow:0 14px 38px #0008}
+.satellite-art{background:radial-gradient(ellipse,#71442c,#201610 72%)}
+.satellite-symbol{color:#ffc18e}.satellite-orbit{background:#e99a69}
+.ai-art{background:radial-gradient(circle,#78401f,#20150f 70%)}
+.ai-orb{border-color:#ff9a60;box-shadow:0 0 48px #f0783233}.ai-orb span{color:#ffad7b}
+.ai-ring{border-color:#f0783266}
+.card-bottom h3{color:#fff5ec}.card-bottom p{color:#c6b6a8}.card-bottom>span{color:#ff9a60}
+.work-note{color:#c7b6a7}
+.research{background:#fffaf3}
+.research h2 em{color:#c65b25}
+.research-rows{border-color:#ded1c3}
+.research-rows article{border-color:#ded1c3}
+.research-rows article>span,.research-rows b{color:#c65b25}
+.research-rows p{color:#655b52}
+.research-note{background:#f0e4d7}.note-mark{color:#c65b25}.research-note p{color:#685b50}.research-note p b{color:#251d17}
+.recognition{background:linear-gradient(130deg,#251911,#17120f);color:#fff5ec}
+.recognition-note{color:#c8b9ad}
+.award-card{border-color:#a95b32;background:linear-gradient(145deg,#38251a,#211710)}
+.award-top,.award-details span,.award-label{color:#ff9a60}
+.award-symbol{color:#f07832}.award-project b{color:#ffd0ae}.award-rule{background:#f0783244}
+.award-details b{color:#f6e8dc}.award-footnote{color:#c4b1a2}
+.media{background:#f3ece2}
+.media h2 em{color:#b84e1b}
+.media-great{background:#211710;color:#fff4e9}
+.media-tech{background:#322116;color:#fff4e9}
+.media-future{background:#3b2619;color:#fff4e9}
+.media-monogram{color:#ff985d}.media-tech .media-monogram,.media-future .media-monogram{color:#ffb17f}
+.contact{background:radial-gradient(ellipse at 82% 15%,#542812 0,transparent 38%),#15110e}
+.contact .eyebrow,.contact-side span{color:#ff985d}
+.contact h2 em{color:#ff985d}.contact-main>p:not(.eyebrow){color:#d1c2b5}
+.contact-side{border-color:#67402a}.contact-side b{color:#f5e7db}
+.footer{color:#d2c4b8}.footer p,.footer>span{color:#b4a497}.footer>a:last-child{color:#ff985d}
+.case-hero h1 em{color:#ff985d}.case-hero>p:not(.eyebrow){color:#d1c2b5}
+.case-hero-meta{color:#c0ad9d}
+.case-study{border-color:rgba(255,225,205,.17)}
+.case-number,.case-label{color:#ff985d}.case-label.progress{color:#ffb17f}.case-label.paused{color:#e9a16f}.case-label.concept{color:#d9c2ad}
+.case-subtitle{color:#ffb17f}.case-content>p:not(.case-subtitle),.case-content ul{color:#d1c2b5}
+.case-facts{border-color:rgba(255,225,205,.17)}.case-facts span{color:#ff985d}.case-facts b{color:#f1e5da}
+.case-subsection{border-color:#e2763b}.case-subsection p{color:#d1c2b5}
+.case-cta{background:linear-gradient(120deg,#3a2114,#1b130e)}.case-cta h2 em{color:#ff985d}
+/* Brighter reading surfaces: preserve contrast and give long-form pages visual breathing room */
+.about,.research,.media{box-shadow:inset 0 1px rgba(255,255,255,.5)}
+.about .section-index,.research .section-index,.media .section-index{color:#a94b20}
+.research-rows article:hover{background:rgba(231,116,57,.055)}
+/* Motion system */
+.reveal-ready [data-reveal]{opacity:0;transform:translateY(22px);transition:opacity .75s ease,transform .75s cubic-bezier(.2,.7,.2,1)}
+.reveal-ready [data-reveal].is-visible{opacity:1;transform:translateY(0)}
+.project-card,.media-card,.button,.nav a{transition:transform .28s ease,background-color .28s ease,border-color .28s ease,color .28s ease,box-shadow .28s ease}
+.project-card:hover{transform:translateY(-6px)}
+@keyframes ember-drift{0%{transform:translateX(-2%);opacity:.35}100%{transform:translateX(2%);opacity:1}}
+@keyframes intro-rise{from{opacity:0;transform:translateY(22px);filter:blur(7px)}to{opacity:1;transform:translateY(0);filter:blur(0)}}
+@keyframes intro-glow{0%,100%{opacity:.35;transform:scale(.92)}50%{opacity:.9;transform:scale(1.08)}}
+@media(max-width:650px){
+ .hero{min-height:0;background:radial-gradient(ellipse at 75% 20%,rgba(185,69,20,.28),transparent 42%)}
+ .hero h1{font-size:clamp(39px,11vw,48px)}
+ .ticker>div{color:#302720}
+ .about,.research,.media{padding-inline:20px}
+ .project-card:hover{transform:none}
+}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto}
+ *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
+ .reveal-ready [data-reveal]{opacity:1;transform:none}
+}
