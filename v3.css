@@ -115,3 +115,18 @@ a:focus-visible,button:focus-visible{outline:2px solid #ff9b5e;outline-offset:4p
  *,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
  .reveal-ready [data-reveal]{opacity:1;transform:none}
 }
+
+/* Cinematic intro overlay */
+.cinematic-intro{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 48%,#462313 0,#1b120d 38%,#090807 78%);color:#fff3e8;opacity:1;transition:opacity .6s ease,visibility .6s ease}
+.cinematic-intro:before,.cinematic-intro:after{content:"";position:absolute;border:1px solid rgba(240,120,50,.2);border-radius:50%;width:min(78vw,760px);aspect-ratio:1;animation:intro-glow 3s ease-in-out infinite}
+.cinematic-intro:after{width:min(58vw,560px);border-color:rgba(255,183,133,.18);animation-delay:.4s}
+.intro-orb{position:absolute;width:min(34vw,320px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle at 35% 30%,#ffb17c,#d65c20 30%,#56240e 62%,transparent 72%);filter:blur(18px);opacity:.32;animation:intro-glow 3s ease-in-out infinite}
+.intro-content{position:relative;z-index:1;text-align:center;padding:24px;animation:intro-rise .9s both}
+.intro-kicker{font-size:9px;letter-spacing:.24em;color:#ffad7a}
+.intro-mark{font:800 clamp(82px,15vw,150px)/1 Manrope,sans-serif;letter-spacing:-.12em;margin:20px 0;color:#fff2e7}
+.intro-mark span{color:#f07832}
+.intro-content p{font:italic clamp(17px,2.5vw,24px) Playfair Display,Georgia,serif;color:#f3c7a9}
+.intro-skip{margin-top:32px;border:1px solid #a95a32;background:transparent;color:#f4d5c1;padding:11px 16px;font-size:9px;letter-spacing:.16em;cursor:pointer}
+.intro-skip:hover{background:#f07832;color:#1b120c}
+.cinematic-intro.intro-leave{opacity:0;visibility:hidden}
+@media(prefers-reduced-motion:reduce){.cinematic-intro{display:none}}
