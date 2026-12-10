@@ -6,7 +6,7 @@
 
   // Add a brief cinematic title card on the homepage only. Visitors can skip it.
   const isHome = location.pathname.endsWith("/") || location.pathname.endsWith("/index.html");
-  if (isHome && !reduceMotion && !sessionStorage.getItem("gb-v3-intro-seen")) {
+  let introSeen = false;\n  try { introSeen = sessionStorage.getItem("gb-v3-intro-seen") === "1"; } catch (_) {}\n  if (isHome && !reduceMotion && !introSeen) {
     const intro = document.createElement("div");
     intro.className = "cinematic-intro";
     intro.setAttribute("role", "dialog");
@@ -15,7 +15,7 @@
     document.body.prepend(intro);
     const finish = () => {
       if (!intro.isConnected) return;
-      sessionStorage.setItem("gb-v3-intro-seen", "1");
+      try { sessionStorage.setItem("gb-v3-intro-seen", "1"); } catch (_) {}
       intro.classList.add("intro-leave");
       window.setTimeout(() => intro.remove(), 650);
     };
